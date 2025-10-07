@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teman</title>
+</head>
+<body>
+    <h1>Daftar Teman Temanku</h1>
+
+    {% if daftar %}
+        <ul>
+            {% for nama in daftar %}
+                <li>{{ nama }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Tidak ada teman</p>
+    {% endif %}
+
+    <a href="/">Kembali ke Home</a>
+</body>
+</html>

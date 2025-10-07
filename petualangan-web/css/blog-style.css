@@ -1,0 +1,23 @@
+body {
+    background-color: #bbfca2;
+}
+header {
+    color: #ff6600;
+}
+footer {
+    color: #000983;
+}
+article {
+    color: #000000;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+h2 {
+    color: #2600ff;
+}
+p {
+    color: #000000;
+}
